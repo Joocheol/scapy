@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep packet captures and local-only data out of the public repository
+*.pcap
+*.pcapng
+*.pcap.gz
+*.pcapng.gz
+captures/
+.DS_Store
